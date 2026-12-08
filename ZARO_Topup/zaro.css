@@ -3776,3 +3776,57 @@ h1, h2, h3, p, span, a, strong, small {
   background: radial-gradient(ellipse at center, rgba(176, 91, 53, .075), transparent 65%), #121417;
   border-color: rgba(200, 121, 77, .13);
 }
+
+
+/* ZARO high-contrast signature: vivid orange + true black */
+:root {
+  --black: #000000;
+  --dark: #050505;
+  --orange: #ff5a00;
+  --orange-light: #ff7a1a;
+  --white: #f7f5f2;
+  --muted: #8d8d8d;
+  --border: rgba(255,255,255,.09);
+}
+body { background: #000; }
+.navbar { background: rgba(5,5,5,.92); }
+.nav-button, .main-button {
+  background: #ff5a00;
+  color: #050505;
+}
+.nav-button:hover, .main-button:hover {
+  background: #ff7626;
+  box-shadow: 0 12px 34px rgba(255,90,0,.28);
+}
+.nav-links a:hover, .nav-links a.active,
+.secondary-button:hover, .logo-bottom-accent,
+.statement-number, .features-heading > span,
+.feature-icon, .final-content > span,
+.final-content h2 strong { color: #ff5a00; }
+.hero-label { color: #ff7a1a; }
+.hero-label-line, .hero-bottom-dot, .index-line, .scroll-line {
+  background: #ff5a00;
+}
+.hero h1 span {
+  -webkit-text-stroke-color: #ff5a00;
+  text-shadow: 0 0 32px rgba(255,90,0,.16);
+}
+.background-effects .orb-one { background: rgba(255,75,0,.12); }
+.background-effects .orb-two { background: rgba(255,95,10,.075); }
+.visual-orbit { border-color: rgba(255,90,0,.2); }
+.orbit-b { border-color: rgba(255,255,255,.075); }
+.visual-shadow { background: rgba(255,75,0,.2); }
+.logo-container {
+  background: linear-gradient(145deg, #151515, #030303);
+  border-color: rgba(255,90,0,.32);
+  box-shadow: 0 30px 100px rgba(0,0,0,.82), 0 0 55px rgba(255,75,0,.09);
+}
+.logo-container img { filter: drop-shadow(0 15px 30px rgba(255,90,0,.13)); }
+.brand-statement {
+  background: linear-gradient(100deg, rgba(255,75,0,.045), transparent 70%);
+}
+.feature-item:hover { background: rgba(255,90,0,.04); }
+.final-section {
+  background: radial-gradient(ellipse at center, rgba(255,75,0,.13), transparent 65%), #050505;
+  border-color: rgba(255,90,0,.24);
+}
