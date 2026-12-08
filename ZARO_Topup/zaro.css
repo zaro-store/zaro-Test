@@ -4407,7 +4407,7 @@ body>*{position:relative;z-index:2}
 
 /* ZARO VISIBLE CINEMATIC FX LAYER */
 #zaro-cinematic-fx{
-  position:fixed;inset:0;z-index:1.5;overflow:hidden;pointer-events:none;
+  position:fixed;inset:0;z-index:1;overflow:hidden;pointer-events:none;
   isolation:isolate;mix-blend-mode:screen;
 }
 #zaro-cinematic-fx .zaro-smoke{
