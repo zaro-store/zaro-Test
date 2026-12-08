@@ -4403,3 +4403,48 @@ body>*{position:relative;z-index:2}
 }
 @media(max-width:700px){body::before{background-position:center,50% 45%;background-size:auto 100%}body::after{opacity:.8}}
 @media(prefers-reduced-motion:reduce){body::before,body::after{animation:none!important}}
+
+
+/* ZARO VISIBLE CINEMATIC FX LAYER */
+#zaro-cinematic-fx{
+  position:fixed;inset:0;z-index:1.5;overflow:hidden;pointer-events:none;
+  isolation:isolate;mix-blend-mode:screen;
+}
+#zaro-cinematic-fx .zaro-smoke{
+  position:absolute;width:48vw;height:34vw;max-height:520px;max-width:760px;
+  border-radius:50%;filter:blur(48px);
+  background:radial-gradient(ellipse,rgba(165,165,165,.22) 0%,rgba(100,100,100,.12) 38%,transparent 72%);
+  opacity:0;will-change:transform,opacity;
+  animation:zaroSmokeRoll 17s ease-in-out infinite;
+}
+#zaro-cinematic-fx .smoke-a{left:-12%;bottom:2%;animation-delay:-4s}
+#zaro-cinematic-fx .smoke-b{right:-13%;bottom:9%;animation-delay:-11s;animation-duration:21s;transform:scale(1.25)}
+#zaro-cinematic-fx .smoke-c{left:27%;bottom:-18%;animation-delay:-8s;animation-duration:24s;transform:scale(1.4)}
+#zaro-cinematic-fx .zaro-spark{
+  position:absolute;bottom:-24px;left:var(--x);width:var(--s);height:var(--s);
+  border-radius:50%;background:#ff9a42;
+  box-shadow:0 0 5px 2px rgba(255,100,12,.8),0 0 14px 4px rgba(255,65,0,.42);
+  opacity:0;will-change:transform,opacity;
+  animation:zaroSparkFly var(--t) linear var(--d) infinite;
+}
+#zaro-cinematic-fx .zaro-spark:nth-of-type(4n){width:3px;height:3px;background:#fff0c8;box-shadow:0 0 7px 3px rgba(255,195,115,.9),0 0 17px 5px rgba(255,90,0,.5)}
+@keyframes zaroSmokeRoll{
+  0%{transform:translate3d(-7%,12%,0) scale(.72) rotate(-8deg);opacity:0}
+  25%{opacity:.72}
+  60%{transform:translate3d(12%,-20%,0) scale(1.22) rotate(10deg);opacity:.42}
+  100%{transform:translate3d(25%,-42%,0) scale(1.48) rotate(18deg);opacity:0}
+}
+@keyframes zaroSparkFly{
+  0%{transform:translate3d(0,0,0) scale(.55);opacity:0}
+  12%{opacity:1}
+  68%{opacity:.85}
+  100%{transform:translate3d(var(--drift),-112vh,0) scale(.08);opacity:0}
+}
+body>*:not(#zaro-cinematic-fx){position:relative;z-index:2}
+@media(max-width:700px){
+ #zaro-cinematic-fx .zaro-smoke{width:90vw;height:65vw;filter:blur(35px)}
+ #zaro-cinematic-fx .zaro-spark{box-shadow:0 0 4px 1px rgba(255,100,12,.8),0 0 9px 3px rgba(255,65,0,.4)}
+}
+@media(prefers-reduced-motion:reduce){
+ #zaro-cinematic-fx .zaro-smoke,#zaro-cinematic-fx .zaro-spark{animation:none!important}
+}
