@@ -4262,3 +4262,51 @@ body::after {
 @media(prefers-reduced-motion:reduce) {
   body::before,body::after { animation:none !important; }
 }
+
+
+/* ZARO GAMEVERSE 2.0 — cinematic arena, animated without changing page layout */
+html, body { background:#000 !important; }
+body { position:relative !important; isolation:isolate !important; background:#000 !important; }
+body::before {
+  content:""; position:fixed; inset:-3%; z-index:-2; pointer-events:none;
+  background-image:
+    linear-gradient(180deg,rgba(0,0,0,.38),rgba(0,0,0,.12) 44%,rgba(0,0,0,.62)),
+    radial-gradient(ellipse at 50% 55%,rgba(255,73,0,.14),transparent 52%),
+    url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201600%201000%22%20fill%3D%22none%22%3E%0A%3Cdefs%3E%0A%20%3ClinearGradient%20id%3D%22bg%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23090909%22%2F%3E%3Cstop%20offset%3D%22.58%22%20stop-color%3D%22%23030303%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3CradialGradient%20id%3D%22core%22%3E%3Cstop%20stop-color%3D%22%23ff5a00%22%20stop-opacity%3D%22.5%22%2F%3E%3Cstop%20offset%3D%22.4%22%20stop-color%3D%22%23ff3b00%22%20stop-opacity%3D%22.14%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23000%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%0A%20%3ClinearGradient%20id%3D%22edge%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23ff5a00%22%20stop-opacity%3D%22.8%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff5a00%22%20stop-opacity%3D%220%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3ClinearGradient%20id%3D%22floor%22%20x2%3D%220%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%231b0903%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23020202%22%2F%3E%3C%2FlinearGradient%3E%0A%20%3Cfilter%20id%3D%22blur%22%3E%3CfeGaussianBlur%20stdDeviation%3D%2222%22%2F%3E%3C%2Ffilter%3E%0A%20%3Cfilter%20id%3D%22glow%22%3E%3CfeGaussianBlur%20stdDeviation%3D%227%22%20result%3D%22b%22%2F%3E%3CfeMerge%3E%3CfeMergeNode%20in%3D%22b%22%2F%3E%3CfeMergeNode%20in%3D%22SourceGraphic%22%2F%3E%3C%2FfeMerge%3E%3C%2Ffilter%3E%0A%3C%2Fdefs%3E%0A%3Crect%20width%3D%221600%22%20height%3D%221000%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%3Cellipse%20cx%3D%22800%22%20cy%3D%22520%22%20rx%3D%22580%22%20ry%3D%22390%22%20fill%3D%22url(%23core)%22%2F%3E%0A%3Cg%20opacity%3D%22.65%22%20stroke%3D%22%23ff5a00%22%20stroke-width%3D%223%22%20filter%3D%22url(%23glow)%22%3E%0A%20%3Cpath%20d%3D%22M800%20130%201030%20355%201030%20610%20800%20790%20570%20610%20570%20355Z%22%20opacity%3D%22.42%22%2F%3E%0A%20%3Cpath%20d%3D%22M800%20205%20965%20370%20965%20585%20800%20715%20635%20585%20635%20370Z%22%20opacity%3D%22.58%22%2F%3E%0A%20%3Cpath%20d%3D%22M800%20270%20900%20370%20900%20560%20800%20640%20700%20560%20700%20370Z%22%20opacity%3D%22.7%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20fill%3D%22%23090909%22%20stroke%3D%22%234b1b0a%22%20stroke-width%3D%223%22%3E%0A%20%3Cpath%20d%3D%22M0%20470%20115%20385%20210%20455%20210%20790%200%20850Z%22%2F%3E%3Cpath%20d%3D%22M80%20430%20145%20315%20225%20430%20225%20810%2080%20845Z%22%2F%3E%0A%20%3Cpath%20d%3D%22M230%20500%20330%20395%20420%20465%20420%20825%20230%20870Z%22%2F%3E%3Cpath%20d%3D%22M1180%20465%201280%20380%201370%20455%201370%20820%201180%20860Z%22%2F%3E%0A%20%3Cpath%20d%3D%22M1370%20420%201450%20310%201530%20420%201530%20845%201370%20810Z%22%2F%3E%3Cpath%20d%3D%22M1480%20490%201560%20420%201600%20455%201600%20870%201480%20850Z%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20stroke%3D%22%23ff5a00%22%20stroke-width%3D%224%22%20opacity%3D%22.5%22%3E%0A%20%3Cpath%20d%3D%22M145%20350v430M330%20430v385M1280%20415v390M1450%20330v450%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20620h420M1180%20620h420%22%20opacity%3D%22.45%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20fill%3D%22%23ff5a00%22%20opacity%3D%22.45%22%3E%0A%20%3Cpath%20d%3D%22M110%20500h18v45h-18zm45%200h18v45h-18zm0%2080h18v45h-18zm-45%200h18v45h-18z%22%2F%3E%0A%20%3Cpath%20d%3D%22M1280%20500h18v45h-18zm45%200h18v45h-18zm0%2080h18v45h-18zm-45%200h18v45h-18z%22%2F%3E%0A%3C%2Fg%3E%0A%3Cpath%20d%3D%22M0%20770%20520%20650%20800%20720%201080%20650%201600%20770V1000H0Z%22%20fill%3D%22url(%23floor)%22%2F%3E%0A%3Cg%20stroke%3D%22%23ff5a00%22%20stroke-width%3D%222%22%20opacity%3D%22.35%22%3E%0A%20%3Cpath%20d%3D%22M800%20720%200%201000M800%20720%20250%201000M800%20720%20500%201000M800%20720%201100%201000M800%20720%201350%201000M800%20720%201600%201000%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20820h1600M0%20875h1600M0%20940h1600%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20stroke%3D%22%23ff6a1a%22%20stroke-width%3D%225%22%20opacity%3D%22.65%22%20filter%3D%22url(%23glow)%22%3E%0A%20%3Cpath%20d%3D%22M800%200v145M0%20275%20570%20390M1600%20260%201030%20390%22%2F%3E%0A%20%3Cpath%20d%3D%22M0%20760%20560%20620M1600%20760%201040%20620%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20fill%3D%22%23ff6a1a%22%20filter%3D%22url(%23glow)%22%3E%0A%20%3Ccircle%20cx%3D%22285%22%20cy%3D%22250%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%22420%22%20cy%3D%22180%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%221210%22%20cy%3D%22220%22%20r%3D%224%22%2F%3E%3Ccircle%20cx%3D%221390%22%20cy%3D%22285%22%20r%3D%223%22%2F%3E%0A%20%3Ccircle%20cx%3D%22510%22%20cy%3D%22560%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%221090%22%20cy%3D%22540%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22760%22%20cy%3D%22120%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22890%22%20cy%3D%22170%22%20r%3D%223%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20stroke%3D%22%23fff%22%20stroke-opacity%3D%22.2%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M80%20180h170l-30%2030H80zM1320%20150h190l-35%2035h-155zM650%2080h100l-20%2020h-80z%22%2F%3E%3C%2Fg%3E%0A%3Crect%20width%3D%221600%22%20height%3D%221000%22%20fill%3D%22url(%23bg)%22%20opacity%3D%22.2%22%2F%3E%0A%3C%2Fsvg%3E");
+  background-repeat:no-repeat; background-position:center,center,center 48%;
+  background-size:100% 100%,100% 100%,cover;
+  transform:scale(1.02);
+  animation:zaroArenaMove 34s ease-in-out infinite alternate;
+  filter:saturate(1.12) contrast(1.08);
+}
+body::after {
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background-image:
+    radial-gradient(ellipse at 18% 75%,rgba(255,76,0,.12),transparent 32%),
+    radial-gradient(ellipse at 83% 35%,rgba(255,96,18,.10),transparent 30%),
+    radial-gradient(2px 2px at 8% 18%,rgba(255,125,48,.95) 98%,transparent),
+    radial-gradient(2px 2px at 21% 63%,rgba(255,255,255,.75) 98%,transparent),
+    radial-gradient(2px 2px at 37% 29%,rgba(255,90,0,.9) 98%,transparent),
+    radial-gradient(2px 2px at 59% 77%,rgba(255,255,255,.65) 98%,transparent),
+    radial-gradient(2px 2px at 76% 21%,rgba(255,90,0,.95) 98%,transparent),
+    radial-gradient(2px 2px at 91% 58%,rgba(255,155,70,.8) 98%,transparent),
+    linear-gradient(115deg,transparent 0 48.9%,rgba(255,88,0,.09) 49.7%,transparent 50.5%),
+    radial-gradient(ellipse at center,transparent 28%,rgba(0,0,0,.82) 100%);
+  background-size:100% 100%,100% 100%,210px 230px,250px 260px,280px 240px,230px 270px,290px 250px,260px 280px,100% 100%,100% 100%;
+  animation:zaroArenaParticles 42s linear infinite,zaroArenaBreath 7s ease-in-out infinite alternate;
+  opacity:.62;
+}
+@keyframes zaroArenaMove {
+  0% { background-position:center,center,48% 48%; transform:scale(1.02) translate3d(0,0,0); }
+  100% { background-position:center,center,53% 52%; transform:scale(1.09) translate3d(0,-.5%,0); }
+}
+@keyframes zaroArenaParticles {
+  from { background-position:center,center,0 0,0 0,0 0,0 0,0 0,0 0,center,center; }
+  to { background-position:center,center,210px -230px,-250px 260px,280px -240px,-230px 270px,290px -250px,-260px 280px,center,center; }
+}
+@keyframes zaroArenaBreath { from { opacity:.38; filter:brightness(.86); } to { opacity:.7; filter:brightness(1.18); } }
+@media(max-width:700px) {
+  body::before { background-position:center,center,center 42%; background-size:100% 100%,100% 100%,auto 100%; }
+  body::after { opacity:.42; }
+}
+@media(prefers-reduced-motion:reduce) { body::before,body::after { animation:none !important; } }
