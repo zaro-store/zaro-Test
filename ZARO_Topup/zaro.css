@@ -4131,3 +4131,68 @@ html,body { background-color:#000 !important; }
 @media (prefers-reduced-motion:reduce) {
   body::before,body::after { animation:none !important; }
 }
+
+
+/* =========================================================
+   ZARO PREMIUM BLACK GRID - unified storefront background
+   ========================================================= */
+:root {
+  --black: #000000;
+  --dark: #050505;
+  --orange: #ff5a00;
+  --orange-light: #ff7a1a;
+}
+html, body { background: #000 !important; }
+body {
+  position: relative;
+  isolation: isolate;
+  background-color: #000 !important;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: -35%;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .58;
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(255,91,22,.34) 1px, transparent 1.8px),
+    linear-gradient(rgba(255,255,255,.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.055) 1px, transparent 1px),
+    linear-gradient(135deg, transparent 0 48%, rgba(255,90,0,.11) 49.7%, transparent 50.4% 100%);
+  background-size: 46px 46px, 76px 76px, 76px 76px, 100% 100%;
+  background-position: 0 0, 0 0, 0 0, 0 0;
+  transform: perspective(900px) rotateX(58deg) scale(1.7);
+  transform-origin: center 42%;
+  animation: zaroGridDrift 38s linear infinite;
+  mask-image: linear-gradient(to bottom, transparent 2%, #000 25%, #000 78%, transparent 100%);
+}
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .36;
+  background:
+    linear-gradient(180deg, transparent 0%, rgba(255,90,0,.035) 49.7%, rgba(255,90,0,.16) 50%, rgba(255,90,0,.035) 50.3%, transparent 100%),
+    radial-gradient(ellipse at 50% 105%, rgba(255,75,0,.12), transparent 48%),
+    radial-gradient(ellipse at 50% -15%, rgba(255,255,255,.035), transparent 42%);
+  background-size: 100% 220%, 100% 100%, 100% 100%;
+  animation: zaroScanPass 12s ease-in-out infinite;
+}
+/* Retire the previous orb/glow overlays completely. */
+.background-effects, .effects, .light-orb, .grid-overlay, .orb-one, .orb-two {
+  display: none !important;
+}
+@keyframes zaroGridDrift {
+  0% { background-position: 0 0, 0 0, 0 0, 0 0; }
+  100% { background-position: 46px 46px, 0 76px, 76px 0, 0 0; }
+}
+@keyframes zaroScanPass {
+  0%, 100% { background-position: 0 -120%, center, center; opacity: .22; }
+  50% { background-position: 0 120%, center, center; opacity: .42; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body::before, body::after { animation: none !important; }
+}
