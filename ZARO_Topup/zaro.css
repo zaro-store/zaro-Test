@@ -3709,3 +3709,70 @@ h1, h2, h3, p, span, a, strong, small {
  .section-heading .games-catalog-tools input { height:43px !important; font-size:13px !important; }
  .section-heading .games-catalog-tools span { min-width:65px !important; font-size:10px !important; }
 }
+
+
+/* ZARO refined palette: softer copper, calmer contrast */
+:root {
+  --black: #0b0c0e;
+  --dark: #121417;
+  --orange: #c8794d;
+  --orange-light: #d99a70;
+  --white: #eeeae5;
+  --muted: #96918b;
+  --border: rgba(226, 214, 202, .085);
+}
+.nav-button,
+.main-button {
+  background: #b96e46;
+  color: #0c0d0f;
+}
+.nav-button:hover,
+.main-button:hover {
+  background: #cc8963;
+  box-shadow: 0 10px 28px rgba(185, 110, 70, .14);
+}
+.nav-links a:hover,
+.nav-links a.active,
+.secondary-button:hover,
+.logo-bottom-accent,
+.statement-number,
+.features-heading > span,
+.feature-icon,
+.final-content > span,
+.final-content h2 strong {
+  color: #c8794d;
+}
+.hero-label { color: #c99070; }
+.hero-label-line,
+.hero-bottom-dot,
+.index-line,
+.scroll-line { background: #b96e46; }
+.hero h1 span {
+  -webkit-text-stroke-color: #c8794d;
+  text-shadow: 0 0 24px rgba(200, 121, 77, .055);
+}
+.background-effects .orb-one {
+  background: rgba(176, 91, 53, .075);
+}
+.background-effects .orb-two {
+  background: rgba(190, 120, 78, .045);
+}
+.visual-orbit { border-color: rgba(200, 121, 77, .12); }
+.orbit-b { border-color: rgba(230, 220, 210, .065); }
+.visual-shadow {
+  background: rgba(176, 91, 53, .11);
+}
+.logo-container {
+  background: linear-gradient(145deg, rgba(34, 35, 37, .96), rgba(13, 14, 16, .98));
+  border-color: rgba(200, 121, 77, .2);
+  box-shadow: 0 30px 90px rgba(0,0,0,.58), 0 0 42px rgba(176,91,53,.055);
+}
+.logo-container img { filter: drop-shadow(0 12px 25px rgba(200,121,77,.08)); }
+.brand-statement {
+  background: linear-gradient(100deg, rgba(176, 91, 53, .028), transparent 70%);
+}
+.feature-item:hover { background: rgba(200, 121, 77, .025); }
+.final-section {
+  background: radial-gradient(ellipse at center, rgba(176, 91, 53, .075), transparent 65%), #121417;
+  border-color: rgba(200, 121, 77, .13);
+}
