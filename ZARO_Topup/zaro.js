@@ -84,6 +84,35 @@ document.addEventListener("DOMContentLoaded", () => {
     })
     .catch(error => console.warn("ZARO platform settings unavailable", error));
 
+
+  // Cinematic smoke and rising embers, rendered as real animated elements.
+  if (!document.getElementById("zaro-cinematic-fx")) {
+    const fx = document.createElement("div");
+    fx.id = "zaro-cinematic-fx";
+    fx.setAttribute("aria-hidden", "true");
+    ["smoke-a","smoke-b","smoke-c"].forEach(name => {
+      const smoke = document.createElement("span");
+      smoke.className = "zaro-smoke " + name;
+      fx.appendChild(smoke);
+    });
+    for (let i = 0; i < 54; i++) {
+      const spark = document.createElement("i");
+      spark.className = "zaro-spark";
+      const x = (i * 37 + 11) % 100;
+      const drift = ((i * 29) % 150) - 75;
+      const size = 1 + ((i * 7) % 3);
+      const duration = 5 + ((i * 13) % 90) / 10;
+      const delay = -((i * 17) % 90) / 10;
+      spark.style.setProperty("--x", x + "%");
+      spark.style.setProperty("--drift", drift + "px");
+      spark.style.setProperty("--s", size + "px");
+      spark.style.setProperty("--t", duration + "s");
+      spark.style.setProperty("--d", delay + "s");
+      fx.appendChild(spark);
+    }
+    document.body.prepend(fx);
+  }
+
   // Current year
   document.querySelectorAll(".footer p").forEach(footer => {
     footer.textContent = footer.textContent.replace(
