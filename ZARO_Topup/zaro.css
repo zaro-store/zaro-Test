@@ -4196,3 +4196,69 @@ body::after {
 @media (prefers-reduced-motion: reduce) {
   body::before, body::after { animation: none !important; }
 }
+
+
+/* ZARO GAMEVERSE — cinematic gaming atmosphere */
+html, body { background:#000 !important; }
+body {
+  position:relative !important;
+  isolation:isolate !important;
+  background:#000 !important;
+  --zaro-game-orange:rgba(255,90,0,.2);
+}
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  pointer-events:none;
+  background-image:
+    radial-gradient(ellipse at 16% 24%,rgba(255,70,0,.13),transparent 34%),
+    radial-gradient(ellipse at 84% 72%,rgba(255,70,0,.10),transparent 36%),
+    radial-gradient(ellipse at 50% 50%,rgba(255,255,255,.025),transparent 62%),
+    url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22900%22%20height%3D%22560%22%20viewBox%3D%220%200%20900%20560%22%20fill%3D%22none%22%3E%3Cg%20stroke%3D%22%23ff5a00%22%20stroke-width%3D%223%22%20opacity%3D%22.72%22%3E%3Cpath%20d%3D%22M230%20205c-48%200-81%2031-99%2084l-39%20116c-18%2055%2032%2092%2075%2059l92-70h382l92%2070c43%2033%2093-4%2075-59l-39-116c-18-53-51-84-99-84H230Z%22%2F%3E%3Cpath%20d%3D%22M245%20286v92m-46-46h92%22%20stroke-width%3D%2215%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22665%22%20cy%3D%22307%22%20r%3D%2213%22%2F%3E%3Ccircle%20cx%3D%22713%22%20cy%3D%22355%22%20r%3D%2213%22%2F%3E%3Cpath%20d%3D%22M565%20278h34m-17-17v34%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M354%20250v30m-15-15h30M445%20250v30m-15-15h30%22%20opacity%3D%22.5%22%2F%3E%3C%2Fg%3E%3Cg%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20opacity%3D%22.22%22%3E%3Cpath%20d%3D%22M75%20105h85m-42-42v85M745%2090h80m-40-40v80M90%20465h70m-35-35v70M760%20465h70m-35-35v70%22%2F%3E%3Cpath%20d%3D%22m430%2070%2028%2028-28%2028-28-28%2028-28Zm-300%20190%2020%2020-20%2020-20-20%2020-20Zm620%2010%2018%2018-18%2018-18-18%2018-18Z%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23ff5a00%22%20opacity%3D%22.38%22%3E%3Crect%20x%3D%22185%22%20y%3D%2295%22%20width%3D%229%22%20height%3D%229%22%2F%3E%3Crect%20x%3D%22210%22%20y%3D%2295%22%20width%3D%229%22%20height%3D%229%22%2F%3E%3Crect%20x%3D%22185%22%20y%3D%22120%22%20width%3D%229%22%20height%3D%229%22%2F%3E%3Crect%20x%3D%22690%22%20y%3D%22120%22%20width%3D%229%22%20height%3D%229%22%2F%3E%3Crect%20x%3D%22715%22%20y%3D%22120%22%20width%3D%229%22%20height%3D%229%22%2F%3E%3Crect%20x%3D%22715%22%20y%3D%22145%22%20width%3D%229%22%20height%3D%229%22%2F%3E%3Crect%20x%3D%22330%22%20y%3D%22445%22%20width%3D%228%22%20height%3D%228%22%2F%3E%3Crect%20x%3D%22355%22%20y%3D%22445%22%20width%3D%228%22%20height%3D%228%22%2F%3E%3Crect%20x%3D%22380%22%20y%3D%22445%22%20width%3D%228%22%20height%3D%228%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"),
+    linear-gradient(180deg,#000 0%,#030303 52%,#000 100%);
+  background-repeat:no-repeat;
+  background-size:70% 75%,65% 75%,100% 100%,min(900px,82vw) auto,100% 100%;
+  background-position:5% 5%,100% 100%,center,center 46%,center;
+  opacity:.72;
+  animation:zaroGameverseGlow 18s ease-in-out infinite alternate;
+}
+body::after {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  opacity:.46;
+  background-image:
+    radial-gradient(2px 2px at 8% 18%,rgba(255,90,0,.9) 98%,transparent),
+    radial-gradient(2px 2px at 22% 72%,rgba(255,255,255,.55) 98%,transparent),
+    radial-gradient(2px 2px at 39% 31%,rgba(255,90,0,.8) 98%,transparent),
+    radial-gradient(2px 2px at 68% 78%,rgba(255,255,255,.5) 98%,transparent),
+    radial-gradient(2px 2px at 88% 27%,rgba(255,90,0,.85) 98%,transparent),
+    linear-gradient(115deg,transparent 0 48.8%,rgba(255,90,0,.12) 49.8%,transparent 50.5% 100%),
+    radial-gradient(ellipse at center,transparent 32%,rgba(0,0,0,.88) 100%);
+  background-size:240px 220px,280px 260px,310px 280px,260px 240px,300px 270px,100% 100%,100% 100%;
+  animation:zaroGameParticles 36s linear infinite,zaroGamePulse 6s ease-in-out infinite alternate;
+}
+@keyframes zaroGameverseGlow {
+  0% { background-position:0% 0%,100% 100%,center,48% 46%,center; transform:scale(1); }
+  100% { background-position:35% 45%,65% 25%,center,53% 51%,center; transform:scale(1.035); }
+}
+@keyframes zaroGameParticles {
+  from { background-position:0 0,0 0,0 0,0 0,0 0,center,center; }
+  to { background-position:240px -220px,-280px 260px,310px -280px,-260px 240px,300px -270px,center,center; }
+}
+@keyframes zaroGamePulse { from { opacity:.28; } to { opacity:.52; } }
+@media(max-width:700px) {
+  body::before {
+    background-size:100% 65%,100% 65%,100% 100%,min(620px,112vw) auto,100% 100%;
+    background-position:0 0,100% 100%,center,center 34%,center;
+    opacity:.48;
+  }
+  body::after { opacity:.3; }
+}
+@media(prefers-reduced-motion:reduce) {
+  body::before,body::after { animation:none !important; }
+}
