@@ -3962,3 +3962,104 @@ body::after {
 @media (prefers-reduced-motion: reduce) {
   body::before, body::after { animation:none !important; }
 }
+
+
+/* ZARO BLACKOUT CINEMATIC BACKGROUND — DEEP BLACK, LAYERED FX */
+html, body {
+  background:#000 !important;
+  background-color:#000 !important;
+}
+body {
+  isolation:isolate !important;
+  background:#000 !important;
+}
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(255,255,255,.022), transparent 58%),
+    radial-gradient(ellipse at 0% 50%, rgba(255,75,0,.075), transparent 34%),
+    radial-gradient(ellipse at 100% 18%, rgba(255,75,0,.055), transparent 30%),
+    linear-gradient(180deg,#000 0%,#020202 48%,#000 100%);
+  background-size:100% 100%, 150% 150%, 150% 150%, 100% 100%;
+  animation:zaroBlackAura 24s ease-in-out infinite alternate;
+}
+body::after {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-1;
+  pointer-events:none;
+  opacity:.42;
+  background-image:
+    radial-gradient(1px 1px at 8% 17%,rgba(255,255,255,.85) 98%,transparent),
+    radial-gradient(1px 1px at 19% 64%,rgba(255,90,0,.9) 98%,transparent),
+    radial-gradient(2px 2px at 36% 28%,rgba(255,255,255,.5) 98%,transparent),
+    radial-gradient(1px 1px at 53% 82%,rgba(255,90,0,.8) 98%,transparent),
+    radial-gradient(1px 1px at 71% 43%,rgba(255,255,255,.65) 98%,transparent),
+    radial-gradient(2px 2px at 89% 72%,rgba(255,90,0,.7) 98%,transparent),
+    linear-gradient(rgba(255,255,255,.022) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.022) 1px,transparent 1px),
+    radial-gradient(ellipse at center,transparent 35%,rgba(0,0,0,.72) 100%);
+  background-size:190px 210px,230px 250px,270px 220px,220px 260px,260px 230px,300px 270px,64px 64px,64px 64px,100% 100%;
+  animation:zaroBlackParticles 55s linear infinite;
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 10%,#000 90%,transparent 100%);
+}
+@keyframes zaroBlackAura {
+  0% { background-position:50% 50%,0% 50%,100% 0%,center; }
+  100% { background-position:50% 50%,80% 20%,10% 80%,center; }
+}
+@keyframes zaroBlackParticles {
+  from { background-position:0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,center; }
+  to { background-position:190px -210px,-230px 250px,270px -220px,-220px 260px,260px -230px,-300px 270px,0 64px,64px 0,center; }
+}
+/* Moving laser hairlines and restrained orange edge glints */
+body {
+  --zaro-orange-glow:rgba(255,75,0,.16);
+}
+.navbar {
+  background:rgba(0,0,0,.88) !important;
+  border:1px solid rgba(255,255,255,.10) !important;
+  box-shadow:0 16px 50px rgba(0,0,0,.72),0 1px 0 rgba(255,90,0,.16) inset,0 0 32px rgba(255,75,0,.035);
+  backdrop-filter:blur(22px) saturate(135%);
+}
+.logo-container {
+  position:relative;
+  overflow:hidden;
+}
+.logo-container::after {
+  content:"";
+  position:absolute;
+  inset:-120% -40%;
+  pointer-events:none;
+  background:linear-gradient(105deg,transparent 44%,rgba(255,110,35,.10) 49%,rgba(255,255,255,.12) 50%,rgba(255,90,0,.10) 51%,transparent 56%);
+  transform:translateX(-70%) rotate(12deg);
+  animation:zaroSheen 9s ease-in-out infinite;
+}
+@keyframes zaroSheen {
+  0%,35% { transform:translateX(-70%) rotate(12deg); }
+  75%,100% { transform:translateX(70%) rotate(12deg); }
+}
+.game-card, .feature-item, .final-section {
+  border-color:rgba(255,255,255,.075);
+  box-shadow:0 18px 60px rgba(0,0,0,.62),0 0 0 1px rgba(255,90,0,.035) inset;
+  backdrop-filter:blur(10px);
+}
+.game-card:hover, .feature-item:hover {
+  transform:translateY(-5px);
+  border-color:rgba(255,90,0,.5) !important;
+  box-shadow:0 24px 65px rgba(0,0,0,.72),0 0 30px rgba(255,75,0,.12),0 0 0 1px rgba(255,90,0,.12) inset;
+}
+.nav-button, .main-button {
+  box-shadow:0 0 0 1px rgba(255,255,255,.12) inset,0 8px 28px rgba(255,75,0,.20);
+}
+.nav-button:hover, .main-button:hover {
+  box-shadow:0 0 0 1px rgba(255,255,255,.18) inset,0 10px 34px rgba(255,75,0,.32),0 0 40px rgba(255,75,0,.15);
+}
+::selection { background:#ff5a00; color:#000; }
+@media (prefers-reduced-motion:reduce) {
+  body::before,body::after,.logo-container::after { animation:none !important; }
+}
